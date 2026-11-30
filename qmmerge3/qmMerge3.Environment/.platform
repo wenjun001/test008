@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "qmMerge3",
+    "description": "qmerge run 3: committed under main's default, then V2 with a Quick Mode library"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ff753d0f-abaa-9404-4f56-fa68e7e94968"
+  }
+}
