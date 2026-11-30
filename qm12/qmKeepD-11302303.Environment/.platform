@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "qmKeepD-11302303",
+    "description": "qkeep2 D (D17 question 1, updates)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4b4d472e-c488-b7f5-4191-a596d1de918c"
+  }
+}
