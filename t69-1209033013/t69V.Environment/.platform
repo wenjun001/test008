@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "Environment",
-    "displayName": "t69S",
-    "description": "E2E t69S from Git"
+    "displayName": "t69V",
+    "description": "E2E t69V from Git"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "86265200-c02e-4c0f-944c-bccc399c042b"
+    "logicalId": "83458c54-0b17-458e-8712-c2cef78dee41"
   }
 }
