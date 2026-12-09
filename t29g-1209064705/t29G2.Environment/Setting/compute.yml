@@ -13,5 +13,5 @@ dynamic_executor_allocation:
   minExecutors: 1
   maxExecutors: 2
 spark_conf:
-  spark.t29.mark: t29a1209064705
+  spark.t29.mark: t29d1x1209064705
 runtime_version: "1.3"
