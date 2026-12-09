@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "tpyPG",
+    "description": "E2E tpyPG from Git"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "81fffb4e-94d9-45b5-8d4b-4050f9635fa1"
+  }
+}
