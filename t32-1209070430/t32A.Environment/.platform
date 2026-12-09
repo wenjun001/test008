@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "t32A",
+    "description": "E2E T-32 live pool"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f43aed46-e586-aeea-4cd3-6372d3903755"
+  }
+}
