@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "t29G2",
+    "description": "E2E t29G2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ca53dc24-bf04-b583-4ecc-92b3baf18392"
+  }
+}
