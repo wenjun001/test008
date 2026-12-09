@@ -6,9 +6,9 @@ instance_pool:
   type: Workspace
 live_pool:
   state: Enabled
-  max_cluster_to_hydrate_per_activation: 1
-  deactivate_on_idle_in_minutes: 20
-  reactivate_interval_in_minutes: 30
+  max_cluster_to_hydrate_per_activation: 2
+  deactivate_on_idle_in_minutes: 25
+  reactivate_interval_in_minutes: 45
 driver_cores: 4
 driver_memory: "28g"
 executor_cores: 4
