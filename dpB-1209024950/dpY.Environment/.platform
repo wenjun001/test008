@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "dpY",
+    "description": "E2E dpY (deployment source)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "268d033f-5d4c-4aa2-bfff-efadc9373868"
+  }
+}

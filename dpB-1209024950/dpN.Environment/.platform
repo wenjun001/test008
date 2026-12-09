@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "dpN",
+    "description": "E2E dpN (deployment source)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "448cf5a4-0311-4585-80ca-4ba4df4f7f21"
+  }
+}

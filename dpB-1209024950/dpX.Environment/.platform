@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "dpX",
+    "description": "E2E dpX (deployment source)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c5ef6d20-cdb2-4a0d-b1c4-d228c800c145"
+  }
+}

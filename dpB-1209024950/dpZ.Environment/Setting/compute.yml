@@ -12,4 +12,6 @@ dynamic_executor_allocation:
   enabled: true
   minExecutors: 1
   maxExecutors: 2
+spark_conf:
+  spark.e2e.dp: published
 runtime_version: "1.3"
