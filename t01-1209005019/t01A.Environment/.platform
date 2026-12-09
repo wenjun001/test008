@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "t01A",
+    "description": "E2E t01A"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c5d714e0-2942-a1f0-4b96-81eba891a3a7"
+  }
+}
