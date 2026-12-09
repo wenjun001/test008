@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "t24S2",
+    "description": "E2E t24S2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2b15c696-3197-87da-4ade-cbdc59b2d051"
+  }
+}
