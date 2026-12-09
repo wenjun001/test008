@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "tpyM",
+    "description": "E2E tpyM from Git"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6041ae63-39a6-4d39-93e4-b127f27038f0"
+  }
+}
