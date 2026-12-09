@@ -1,2 +1,0 @@
-def aq():
-    return "aq"
