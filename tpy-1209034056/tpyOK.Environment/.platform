@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "tpyOK",
+    "description": "E2E tpyOK from Git"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a01dfcc8-e69a-4bfd-95d9-d42e34520a3f"
+  }
+}
