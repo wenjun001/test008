@@ -5,7 +5,7 @@ instance_pool:
   name: t33pool
   type: Workspace
 live_pool:
-  state: Foo
+  state: Disabled
   max_cluster_to_hydrate_per_activation: 1
   deactivate_on_idle_in_minutes: 20
   reactivate_interval_in_minutes: 30
