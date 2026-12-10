@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "p2S",
+    "description": "E2E p2S"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "686695c2-2e2b-9751-4839-f582fd1946c0"
+  }
+}
