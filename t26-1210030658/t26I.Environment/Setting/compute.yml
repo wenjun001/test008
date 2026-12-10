@@ -13,5 +13,5 @@ dynamic_executor_allocation:
   minExecutors: 1
   maxExecutors: 2
 spark_conf:
-  spark.t26.mark: before
+  spark.t26.mark: after
 runtime_version: "1.3"
