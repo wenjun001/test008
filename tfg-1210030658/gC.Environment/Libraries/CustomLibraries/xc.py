@@ -1,0 +1,2 @@
+def xc():
+    return 'xc'
