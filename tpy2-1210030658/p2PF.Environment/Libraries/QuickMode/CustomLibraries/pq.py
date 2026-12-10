@@ -1,2 +1,0 @@
-def pq():
-    return "pq"
