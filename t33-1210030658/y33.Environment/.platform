@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Environment",
+    "displayName": "y33",
+    "description": "E2E y33 (T-33)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "04050217-7a30-95d1-4b7e-92a4159026c0"
+  }
+}
