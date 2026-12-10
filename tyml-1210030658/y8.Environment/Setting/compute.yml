@@ -14,7 +14,8 @@ dynamic_executor_allocation:
   maxExecutors: 2
 spark_conf:
   spark.e2e.bool: false
-  spark.e2e.int: 42
+  spark.e2e.int: 43
   spark.e2e.null: null
   spark.e2e.str: abc
+  spark.e2e.null2: null
 runtime_version: "1.3"
