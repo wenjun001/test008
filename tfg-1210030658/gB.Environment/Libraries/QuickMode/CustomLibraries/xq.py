@@ -1,0 +1,2 @@
+def xq():
+    return 'xq'
